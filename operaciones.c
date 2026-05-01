@@ -21,5 +21,5 @@ int multiplicar(double a, double b) { //toma dos numeros y retorna su producto.
 /* ── esPar ────────────────────────────────────────────────────────────────── */
 
 int esPar(int n) {
-    return (n % 2) == 0;
+    return (n % 2) == 0; /* version main */
 }
